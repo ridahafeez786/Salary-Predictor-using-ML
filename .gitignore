@@ -1,5 +1,20 @@
+# Secret environment variables
 .env
-venv/
+.env.*
+
+# Python virtual environments
 .venv/
+venv/
+
+# Python cache files
 __pycache__/
 *.pyc
+*.pyo
+
+# Local development tools
+.qodo/
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
